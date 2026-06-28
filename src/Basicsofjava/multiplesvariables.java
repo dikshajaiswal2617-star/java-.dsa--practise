@@ -38,5 +38,17 @@ public class multiplesvariables {
         System.out.println(x+y+""+z);
         System.out.println(x+""+y+z);
 
+
+        int mussu = 100 ;
+        int diksha = 99 ;
+        System.out.println(mussu + diksha);
+        /* _ or $ only these 2 special character can be used in variablenaming and
+        naming number se start nh ho skti but can be in between and alphabet number and these 2 special character
+         can be used for naming or space bhi nh rakh skte or int double class public void yeh sab bhi nh use kr skte
+
+         */
+
+
+
     }
 }
